@@ -1,6 +1,20 @@
-# CoreLibrary #
-## Introduction ##
-This library (CoreLibrary) is a collection of useful C++1x utility classes to assist with multi-threading, logging, networking, custom exceptions, file utilities, INI files, serialization, sorting, string utilities and so on. In other words a general collection of code that is very useful in many different C++ coding projects.
+# Core Library Wiki #
+## Overview ##
+This library (a.k.a. CoreLibrary) is a collection of useful C++1x utility classes and functions to assist with multi-threading, logging, networking, custom exceptions, file utilities, INI files, serialization, sorting, string utilities and so on. In other words a collection of code for general purpose use that is very helpful in many different C++ coding projects.
+
+The code makes use of modern C++1x features, as well as templates and traditional object orientated techniques.
+
+Here is a list of the current sub-libraries within this project.
+* **ASIO**: TCP clients and servers, UDP senders and recievers, multicast senders and recievers, variuos definitions, types and utilities.
+* **CSV Grid**: Classes to load CSV files into memory in a grid like structure and manipulate their contents and save back to disk. Includes specialisations for CSV files containing purely numerical contents.
+* **Debug Log**: Classes and macros to provide in-app debog log files using multi-threading, as well as a log as a singleton. Can also define custom formatter class to control look and feel of the log files.
+* **Exceptions**: Base class from which to derive custom exceptions that interface with standard and Boost excpetions.
+* **File Utilities**: Functions providing file and directory utilities, such as recursive searching, batch copying etc.
+* **INI Files**: Utility classes to load INI files into memory, easily manipulate the contents and save back to disk.
+* **Serialisation**: Utility functions and classes to simplify serialisation using either POD objects, Cereal serialisable objects or Google ptocol buffers.
+* **Sorting**: Generic implementaions of several sorting algorithms, more for demonstrative purposes than actual use.
+* **String Utilities**: Various string related convenience utility functions for string formatting and conversion.
+* **Threads**: Useful threading utility classes providing threaded base class, message queue thread, event triggered thread, as well as thread group management, thread-safe queue and a bounded buffer. 
 
 If you find any of this code useful and use it in your software or take parts of it to base your own work on then please give credit and respect the licence.
 
@@ -8,36 +22,4 @@ It is licensed under the terms of LGPL 3.0 and the relevant documentation for th
 
 The code is the work of me (Duncan Crutchley) (<dac1976github@outlook.com>).
 
-Copyright (C) 2014 onwards Duncan Crutchley.
-
-## Requirements ##
-This library has been developed in Qt Creator for Windows and Linux. In Windows it is recommended to use the MSVC2017 tool chain from within Qt Creator to build and test the code but it has been used with MSVC2013 and MSVC2015 successfully. Other compilers have been tested in Windows such as Clang 3.4+ and GCC (MinGW) 4.8.X+ and the code should work with these. In Linux the code has been tested with GCC 4.8.X+ and Clang 3.4+. I always try to use the newest stable version of any compiler that I build this code with. So, as such, I won't guarantee I'll maintain support for older compilers as I move my code on with improvements and new features.
-
-On Windows (Win10 64bit) I am currently using MSVC 2017 64bit kit in Qt Creator 4.8.2/ Qt Framework 5.12.2. On Linux (Manjaro) I am currently using GCC 8.2.1 and Clang 8.0.0 kits in Qt Creator 4.8.2 and Qt Framework 5.12.2.
-
-The projects supplied for the library and unit tests are for Qt Creator and will work in Linux and Windows. To achieve this the projects rely on the custom mkspecs to be copied from the qt_custom_mkspecs folder into Qt's appropriate mkspec feature folder. Example mkspecs are provided for compatibility with MSVC2017 64bit and Linux. These should be customized for the user's own system.
-
-You may use this code within other development and build environments but it is up to the user to create the required projects or makefiles for those environments. This should be fairly easy by referring to the Qt project (.pro) file and the previously mentioned mkspec files.
-
-This library requires some third-party open source libraries for it to compile and function. These are as follows:
-
-* Boost (tested with 1.57+ but newest version recommended): http://www.boost.org/
-* Cereal (tested with 1.2.1+ but newest version recommended): http://uscilab.github.io/cereal/
-* Loki: http://loki-lib.sourceforge.net/
-* Google Test (tested with 1.7.0+ but newest recommended): https://github.com/google/googletest/graphs/contributors
-* Google Protocol Buffers (tested with 3.7.1 but newest recommended): https://developers.google.com/protocol-buffers/ 
-
-As with compilers I always keep my copies of the above third-party libraries up-to-date with their latest stable versions so I won't guarantee full support for older versoins of these libraries as I continue work on this project.
-
-## Notes ##
-This is largely a hobby project based on the knowledge I've gained in my many years of experience working in software development and academia since 1999. I started the development of this code in early 2014. This represents a collection of, hopefully, straightforward to use and useful classes for commonly occurring software development needs.
-
-All the code has been unit tested with good coverage and I've used this code in my own projects without issue. I also have used much of this code and similar code written by me in commercial projects, often with (soft) real-time requirements, and have not had any issues so feel free to use this in commercial projects as long as you adhere to the license.
-
-I fix bugs and improve the code when necessary but make no guarantees on how often this happens. I provide no warranty or support for any issues that are encountered while using it. Although if you are really stuck email me at the provided address and if I have the time I will try to help or fix the issue if it's within my power to do so
-
-The code is commented using Doxygen style comments so check the documentation in the /docs/html/ folder and open index.html in your browser of choice.
-
-For usage examples I recommend looking at the unit test code in the /UnitTests/GoogleTests folder.
-
-The networking unit tests require network connectivity and expects 2 adapters setup, one on 10.34.6.1/255.255.0.0 and another on 10.35.6.1/255.255.0.0. These can be "virtual" loop-back adapters or physical network adapters but to test multicast group and UDP broadcasts the user must configure their firewalls and security settings appropriately.
+Copyright (C) 2014 onwards, Duncan Crutchley.
