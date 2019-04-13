@@ -31,7 +31,7 @@ The serialisation code in this library makes use of [Cereal](http://uscilab.gith
 [Loki](http://loki-lib.sourceforge.net/) is an open-source library that is quite old now but provides some nice code. In particular it has a very robust implementation of a singleton using template meta programming techniques and various other tricks. This gets use in CoreLibrary to help facilitate the debug log singleton.
 
 ## Google Protocol Buffers ##
-CoreLibrary also supports serialisation by way of Google Protocol Buffers. This is optional. If you don’t have the protobuf library and don’t make use of this code in my library then you won’t notice anything untoward. I am currently using protobuf 3.7.1.
+CoreLibrary also supports serialisation by way of [Google Protocol Buffers ](https://developers.google.com/protocol-buffers/). This is optional. If you don’t have the protobuf library and don’t make use of this code in my library then you won’t notice anything untoward. I am currently using protobuf 3.7.1.
 
 ## Google Test ##
 If you want to compile and run the unit tests you need [Google Test](https://github.com/google/googletest/graphs/contributors). I have used version 1.7.0 and greater.
