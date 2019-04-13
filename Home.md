@@ -17,9 +17,3 @@ Here is a list of the current sub-libraries within this project.
 * **Threads**: Useful threading utility classes providing threaded base class, message queue thread, event triggered thread, as well as thread group management, thread-safe queue and a bounded buffer. 
 
 If you find any of this code useful and use it in your software or take parts of it to base your own work on then please give credit and respect the licence.
-
-It is licensed under the terms of LGPL 3.0 and the relevant documentation for this can be found at the top of each source file and in the LICENSE text file.
-
-The code is the work of me (Duncan Crutchley) (<dac1976github@outlook.com>).
-
-Copyright (C) 2014 onwards, Duncan Crutchley.
