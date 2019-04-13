@@ -34,5 +34,5 @@ The serialisation code in this library makes use of [Cereal](http://uscilab.gith
 CoreLibrary also supports serialisation by way of Google Protocol Buffers. This is optional. If you don’t have the protobuf library and don’t make use of this code in my library then you won’t notice anything untoward. I am currently using protobuf 3.7.1.
 
 ## Google Test ##
-If you want to compile and run the unit tests you need Google Test. I have used version 1.7.0 and greater.
+If you want to compile and run the unit tests you need [Google Test](https://github.com/google/googletest/graphs/contributors). I have used version 1.7.0 and greater.
 
