@@ -25,7 +25,7 @@ This code depends, in places, on a few third-party open source libraries. I have
 Perhaps the biggest dependency in this project is [Boost](http://www.boost.org/). I have built with versions of Boost 1.57 and greater. Currently I am using Boost 1.69. Boost is used for the underlying ASIO objects used by this libraries ASIO network classes. It also uses Boost Filesystem and some of useful Boost utilities.
 
 ## Cereal ##
-The serialisation code in this library makes use of Cereal, which is a library very similar to Boost’s serialisation library and is also API compatible. However, I chose Cereal as it is slightly more light-weight and has better  performance and better built-in archive support than Boost. I am currently using version 1.2.1 of Cereal.
+The serialisation code in this library makes use of [Cereal](http://uscilab.github.io/cereal/), which is a library very similar to Boost’s serialisation library and is also API compatible. However, I chose Cereal as it is slightly more light-weight and has better  performance and better built-in archive support than Boost. I am currently using version 1.2.1 of Cereal.
 
 ## Loki ##
 Loki is an open-source library that is quite old now but provides some nice code. In particular it has a very robust implementation of a singleton using template meta programming techniques and various other tricks. This gets use in CoreLibrary to help facilitate the debug log singleton.
