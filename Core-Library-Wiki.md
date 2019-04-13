@@ -1,5 +1,4 @@
-# Core Library Wiki #
-## Overview ##
+# Overview #
 This library (a.k.a. CoreLibrary) is a collection of useful C++1x utility classes and functions to assist with multi-threading, logging, networking, custom exceptions, file utilities, INI files, serialization, sorting, string utilities and so on. In other words a collection of code for general purpose use that is very helpful in many different C++ coding projects.
 
 The code makes use of modern C++1x features, as well as templates and traditional object orientated techniques.
