@@ -13,5 +13,3 @@ Here is a list of the current sub-libraries within this project.
 * **Sorting**: Generic implementaions of several sorting algorithms, more for demonstrative purposes than actual use.
 * **String Utilities**: Various string related convenience utility functions for string formatting and conversion.
 * **Threads**: Useful threading utility classes providing threaded base class, message queue thread, event triggered thread, as well as thread group management, thread-safe queue and a bounded buffer. 
-
-If you find any of this code useful and use it in your software or take parts of it to base your own work on then please give credit and respect the licence.
